@@ -20,7 +20,7 @@ license-expression==30.4.4
 markdown-it-py==4.3.0
 mdurl==0.1.2
 msgpack==1.2.4
-narwhals==2.29.0
+narwhals==2.30.0
 numpy==2.5.5
 oauthlib==4.0.1
 packageurl-python==0.17.6
