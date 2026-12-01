@@ -8,7 +8,7 @@ cffi==2.1.1
 charset-normalizer==3.5.3
 click==8.5.1
 cryptography==50.0.2
-cyclonedx-python-lib==11.13.0
+cyclonedx-python-lib==11.14.0
 defusedxml==0.7.1
 filelock==4.3.2
 granian==2.8.9
