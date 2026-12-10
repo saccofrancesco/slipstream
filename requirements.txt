@@ -14,7 +14,9 @@ filelock==4.4.2
 granian==2.8.10
 h11==0.16.0
 httpcore==1.0.9
+httpcore2==2.18.1
 httpx==0.29.0
+httpx2==2.18.1
 idna==3.21
 license-expression==30.4.4
 markdown-it-py==4.3.0
@@ -59,7 +61,7 @@ reflex-components-radix==0.11.0
 reflex-components-react-player==0.10.0
 reflex-components-recharts==0.10.0
 reflex-components-sonner==0.10.0
-reflex-hosting-cli==0.2.2.post1
+reflex-hosting-cli==0.2.7
 requests==2.34.2
 requests-oauthlib==2.0.0
 rich==15.0.0
@@ -69,6 +71,7 @@ sortedcontainers==2.4.0
 starlette==1.10.0
 tomli==2.5.0
 tomli_w==1.2.0
+truststore==0.10.5
 typing-inspection==0.4.5
 typing_extensions==4.16.0
 tzdata==2026.6
