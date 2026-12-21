@@ -65,7 +65,7 @@ reflex-hosting-cli==0.2.10
 requests==2.34.2
 requests-oauthlib==2.0.0
 rich==15.0.0
-simple-websocket==1.1.0
+simple-websocket==1.2.1
 six==1.17.0
 sortedcontainers==2.4.0
 starlette==1.11.2
