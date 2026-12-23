@@ -37,7 +37,7 @@ py-serializable==2.2.0
 pycparser==3.12
 pydantic==2.14.4
 pydantic_core==2.50.5
-Pygments==2.21.0
+Pygments==2.21.1
 PyJWT==2.15.1
 pyparsing==3.3.4
 python-dateutil==4.0.0
@@ -65,7 +65,7 @@ reflex-hosting-cli==0.2.10
 requests==2.34.2
 requests-oauthlib==2.0.0
 rich==15.0.0
-simple-websocket==1.2.1
+simple-websocket==1.2.2
 six==1.17.0
 sortedcontainers==2.4.0
 starlette==1.11.2
