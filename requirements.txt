@@ -41,7 +41,7 @@ Pygments==2.21.1
 PyJWT==2.15.1
 pyparsing==3.3.4
 python-dateutil==4.0.0
-python-engineio==4.15.3
+python-engineio==4.16.0
 python-multipart==0.0.37
 python-socketio==5.20.0
 pytz==2026.6
